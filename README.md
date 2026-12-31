@@ -10,7 +10,7 @@ My background combines hands-on analytics with over 10 years of operations, reco
 ## Skills
 
 - **Databases and querying:** SQL, SQL Server Management Studio (SSMS), relational data modeling, data extraction, data validation
-- **Business intelligence and visualisation:** Power BI (DAX, Power Query), interactive dashboard development, KPI tracking, performance reporting
+- **Business intelligence and visualization:** Power BI (DAX, Power Query), interactive dashboard development, KPI tracking, performance reporting
 - **Spreadsheets and programming:** Microsoft Excel (Pivot Tables, VLOOKUP/XLOOKUP, Power Query), Python (pandas), data cleaning, exploratory data analysis (EDA)
 - **Business and operations:** Requirements gathering, process optimization, record reconciliation, stakeholder communication, inventory and vendor tracking
 
